@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanShin - Mode Streetwear</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="navbar-brand">
+                    <h1 class="logo">URBANSHIN</h1>
+                </div>
+
+                <ul class="navbar-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active" data-page="home">Accueil</a></li>
+                    <li><a href="#products" class="nav-link" data-page="products">Produits</a></li>
+                    <li><a href="#categories" class="nav-link" data-page="categories">Collections</a></li>
+                    <li class="auth-required"><a href="#orders" class="nav-link" data-page="orders">Commandes</a></li>
+                    <li class="auth-required"><a href="#profile" class="nav-link" data-page="profile">Mon profil</a></li>
+                    <li class="admin-only"><a href="#admin" class="nav-link" data-page="admin">Admin</a></li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <button class="btn-icon" id="cartBtn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-badge" id="cartBadge">0</span>
+                    </button>
+
+                    <div class="user-menu" id="userMenu">
+                        <button class="btn-icon" id="userBtn">
+                            <i class="fas fa-user"></i>
+                        </button>
+                        <div class="user-dropdown" id="userDropdown">
+                            <div class="auth-links" id="authLinks">
+                                <a href="#" id="loginBtn">Se connecter</a>
+                                <a href="#" id="registerBtn">Créer un compte</a>
+                            </div>
+                            <div class="user-info" id="userInfo" style="display: none;">
+                                <p class="user-name" id="userName"></p>
+                                <a href="#" id="profileBtn">Mon profil</a>
+                                <a href="#" id="requestAdminBtn" class="request-admin-link">Demander l'accès admin</a>
+                                <a href="#" id="logoutBtn">Déconnexion</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn-icon mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content" id="mainContent">
+        <section class="page active" id="homePage">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h2 class="hero-title">Collection Automne-Hiver 2025</h2>
+                        <p class="hero-subtitle">Découvrez les dernières tendances streetwear</p>
+                        <button class="btn btn-primary" data-navigate="products">Explorer</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <section class="featured-products">
+                    <h2 class="section-title">Nouveautés</h2>
+                    <div class="products-grid" id="featuredProducts">
+                        <div class="loading">Chargement...</div>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="page" id="productsPage">
+            <div class="container">
+                <div class="page-header">
+                    <h2 class="page-title">Tous les produits</h2>
+                    <div class="filters">
+                        <select class="filter-select" id="categoryFilter">
+                            <option value="">Toutes les collections</option>
+                        </select>
+                        <input type="text" class="search-input" id="searchInput" placeholder="Rechercher un produit...">
+                    </div>
+                </div>
+                <div class="products-grid" id="productsGrid">
+                    <div class="loading">Chargement...</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="categoriesPage">
+            <div class="container">
+                <h2 class="page-title">Collections</h2>
+                <div class="categories-grid" id="categoriesGrid">
+                    <div class="loading">Chargement...</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="ordersPage">
+            <div class="container">
+                <h2 class="page-title">Mes commandes</h2>
+                <div class="orders-list" id="ordersList">
+                    <div class="loading">Chargement...</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="profilePage">
+            <div class="container">
+                <div class="profile-wrapper">
+                    <div class="profile-header-card">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="profile-identity">
+                            <h2 class="profile-fullname" id="profileFullName"></h2>
+                            <span class="profile-role-badge" id="profileRoleBadge"></span>
+                            <p class="profile-since" id="profileSince"></p>
+                        </div>
+                    </div>
+
+                    <div class="profile-grid">
+                        <div class="profile-card">
+                            <div class="profile-card-header">
+                                <h3>Informations personnelles</h3>
+                                <button class="btn btn-secondary btn-sm" id="editProfileBtn">
+                                    <i class="fas fa-pen"></i> Modifier
+                                </button>
+                            </div>
+                            <div id="profileInfoView">
+                                <div class="profile-info-item">
+                                    <span class="profile-info-label">Nom</span>
+                                    <span class="profile-info-value" id="profileNom"></span>
+                                </div>
+                                <div class="profile-info-item">
+                                    <span class="profile-info-label">Prénom</span>
+                                    <span class="profile-info-value" id="profilePrenom"></span>
+                                </div>
+                                <div class="profile-info-item">
+                                    <span class="profile-info-label">Email</span>
+                                    <span class="profile-info-value" id="profileEmail"></span>
+                                </div>
+                                <div class="profile-info-item">
+                                    <span class="profile-info-label">Téléphone</span>
+                                    <span class="profile-info-value" id="profileTelephone"></span>
+                                </div>
+                            </div>
+                            <form id="profileEditForm" style="display:none;">
+                                <div class="form-group">
+                                    <label for="editNom">Nom</label>
+                                    <input type="text" id="editNom" class="form-control" required minlength="2" maxlength="100">
+                                </div>
+                                <div class="form-group">
+                                    <label for="editPrenom">Prénom</label>
+                                    <input type="text" id="editPrenom" class="form-control" required minlength="2" maxlength="100">
+                                </div>
+                                <div class="form-group">
+                                    <label for="editEmail">Email</label>
+                                    <input type="email" id="editEmail" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="editTelephone">Téléphone</label>
+                                    <input type="tel" id="editTelephone" class="form-control">
+                                </div>
+                                <div class="profile-form-actions">
+                                    <button type="submit" class="btn btn-primary btn-sm">Enregistrer</button>
+                                    <button type="button" class="btn btn-secondary btn-sm" id="cancelEditBtn">Annuler</button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="profile-card">
+                            <div class="profile-card-header">
+                                <h3>Changer le mot de passe</h3>
+                            </div>
+                            <form id="changePasswordForm">
+                                <div class="form-group">
+                                    <label for="currentPassword">Mot de passe actuel</label>
+                                    <input type="password" id="currentPassword" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="newPassword">Nouveau mot de passe</label>
+                                    <input type="password" id="newPassword" class="form-control" required minlength="6">
+                                </div>
+                                <div class="form-group">
+                                    <label for="confirmNewPassword">Confirmer le nouveau mot de passe</label>
+                                    <input type="password" id="confirmNewPassword" class="form-control" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-sm">Mettre à jour</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="adminPage">
+            <div class="container">
+                <h2 class="page-title">Administration</h2>
+                <div class="admin-tabs">
+                    <button class="tab-btn active" data-tab="products">Produits</button>
+                    <button class="tab-btn" data-tab="categories">Collections</button>
+                    <button class="tab-btn" data-tab="orders">Commandes</button>
+                    <button class="tab-btn" data-tab="users">Clients</button>
+                </div>
+                <div class="admin-content" id="adminContent">
+                    <div class="loading">Chargement...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Panier</h3>
+            <button class="btn-close" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Votre panier est vide</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="total-price" id="cartTotal">0,00 €</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn" disabled>
+                Commander
+            </button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Connexion</h3>
+                <button class="btn-close" data-close-modal="loginModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Mot de passe</label>
+                        <input type="password" id="loginPassword" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Se connecter</button>
+                    <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:#666;">
+                        Pas encore de compte ?
+                        <a href="#" id="switchToRegister" style="color:var(--primary-color); font-weight:600;">S'inscrire</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Créer un compte</h3>
+                <button class="btn-close" data-close-modal="registerModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="registerNom">Nom</label>
+                        <input type="text" id="registerNom" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPrenom">Prénom</label>
+                        <input type="text" id="registerPrenom" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerEmail">Email</label>
+                        <input type="email" id="registerEmail" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerTelephone">Téléphone</label>
+                        <input type="tel" id="registerTelephone" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Mot de passe</label>
+                        <input type="password" id="registerPassword" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerConfirmPassword">Confirmer le mot de passe</label>
+                        <input type="password" id="registerConfirmPassword" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Créer mon compte</button>
+                    <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:#666;">
+                        Déjà un compte ?
+                        <a href="#" id="switchToLogin" style="color:var(--primary-color); font-weight:600;">Se connecter</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="productModal">
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h3 id="productModalTitle">Détails du produit</h3>
+                <button class="btn-close" data-close-modal="productModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="productModalBody">
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

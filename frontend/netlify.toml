@@ -1,0 +1,54 @@
+# Configuration Netlify pour UrbanShin Frontend
+# Déploiement du site frontend statique
+
+[build]
+  # Pas de build nécessaire pour un site HTML/JS/CSS simple
+  publish = "."
+
+[build.environment]
+  # Variables d'environnement pour le build
+  NODE_VERSION = "18"
+
+# Redirections et rewrites
+[[redirects]]
+  # Redirection de l'API vers le backend déployé
+  from = "/api/*"
+  to = "https://urbanshin-backend.up.railway.app/api/:splat"
+  status = 200
+  force = true
+
+# Headers de sécurité
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+    # CORS
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "GET, POST, PUT, DELETE, PATCH, OPTIONS"
+    Access-Control-Allow-Headers = "Content-Type, Authorization"
+
+# Cache pour les assets statiques
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Configuration pour SPA (si nécessaire)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

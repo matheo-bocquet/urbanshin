@@ -1,0 +1,7 @@
+# Redirections Netlify pour UrbanShin Frontend
+
+# Redirection de l'API vers le backend
+/api/*  https://urbanshin-backend.up.railway.app/api/:splat  200
+
+# SPA fallback - toutes les routes vers index.html
+/*  /index.html  200

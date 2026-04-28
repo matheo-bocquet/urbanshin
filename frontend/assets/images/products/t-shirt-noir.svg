@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="white"/>
+  <!-- T-shirt body -->
+  <path d="
+    M 145,75
+    Q 200,100 255,75
+    L 340,110
+    L 325,150
+    L 265,130
+    L 265,330
+    Q 200,340 135,330
+    L 135,130
+    L 75,150
+    L 60,110
+    Z
+  " fill="#1a1a1a" stroke="#111" stroke-width="2"/>
+  <!-- Collar shadow -->
+  <path d="M 145,75 Q 200,100 255,75 Q 200,115 145,75Z" fill="#111" opacity="0.4"/>
+  <!-- Sleeve highlights -->
+  <path d="M 265,130 L 325,150 L 340,110 L 275,93Z" fill="#2a2a2a"/>
+  <path d="M 135,130 L 75,150 L 60,110 L 125,93Z" fill="#2a2a2a"/>
+  <!-- Subtle fold lines -->
+  <line x1="200" y1="145" x2="200" y2="320" stroke="#2a2a2a" stroke-width="1.5" opacity="0.5"/>
+  <path d="M 160,200 Q 200,210 240,200" stroke="#2a2a2a" stroke-width="1" fill="none" opacity="0.4"/>
+</svg>

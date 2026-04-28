@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="white"/>
+  <!-- Waistband -->
+  <path d="M 110,55 L 290,55 L 290,80 L 110,80 Z" fill="#1a237e" stroke="#0d1452" stroke-width="1.5"/>
+  <!-- Belt loops -->
+  <rect x="135" y="52" width="12" height="18" rx="2" fill="#111b6e"/>
+  <rect x="192" y="52" width="12" height="18" rx="2" fill="#111b6e"/>
+  <rect x="252" y="52" width="12" height="18" rx="2" fill="#111b6e"/>
+  <!-- Button + fly -->
+  <circle cx="200" cy="68" r="5" fill="#ccc" stroke="#999" stroke-width="1"/>
+  <line x1="200" y1="73" x2="200" y2="88" stroke="#111b6e" stroke-width="2"/>
+  <!-- Main body -->
+  <path d="M 110,80 L 290,80 L 285,210 L 215,210 L 200,240 L 185,210 L 115,210 Z" fill="#283593" stroke="#1a237e" stroke-width="1.5"/>
+  <!-- Left leg -->
+  <path d="M 115,210 L 185,210 L 175,380 L 100,375 Z" fill="#283593" stroke="#1a237e" stroke-width="1.5"/>
+  <!-- Right leg -->
+  <path d="M 215,210 L 285,210 L 300,375 L 225,380 Z" fill="#283593" stroke="#1a237e" stroke-width="1.5"/>
+  <!-- Center seam -->
+  <line x1="200" y1="88" x2="200" y2="240" stroke="#1a237e" stroke-width="1.5" opacity="0.7"/>
+  <!-- Left pocket seam -->
+  <path d="M 130,85 Q 120,110 125,140" stroke="#1a237e" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <!-- Right pocket seam -->
+  <path d="M 270,85 Q 280,110 275,140" stroke="#1a237e" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <!-- Whisker fades (thigh) -->
+  <path d="M 135,170 Q 160,165 180,172" stroke="#3949ab" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M 220,170 Q 240,165 265,172" stroke="#3949ab" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <!-- Knee fades -->
+  <ellipse cx="142" cy="295" rx="25" ry="12" fill="#3949ab" opacity="0.3"/>
+  <ellipse cx="258" cy="295" rx="25" ry="12" fill="#3949ab" opacity="0.3"/>
+  <!-- Leg hem -->
+  <rect x="100" y="370" width="76" height="8" rx="2" fill="#1a237e"/>
+  <rect x="225" y="370" width="76" height="8" rx="2" fill="#1a237e"/>
+</svg>

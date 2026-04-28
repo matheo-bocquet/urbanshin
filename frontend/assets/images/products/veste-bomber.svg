@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="white"/>
+  <!-- Main body -->
+  <path d="
+    M 150,75
+    Q 200,80 250,75
+    L 340,115
+    L 325,158
+    L 268,138
+    L 268,315
+    Q 200,325 132,315
+    L 132,138
+    L 75,158
+    L 60,115
+    Z
+  " fill="#b71c1c" stroke="#8b0000" stroke-width="2"/>
+  <!-- Collar (bomber style - ribbed) -->
+  <path d="M 155,75 Q 200,90 245,75 L 245,60 Q 200,73 155,60 Z" fill="#8b0000" stroke="#6a0000" stroke-width="1.5"/>
+  <!-- Ribbing lines on collar -->
+  <line x1="165" y1="60" x2="163" y2="75" stroke="#6a0000" stroke-width="1" opacity="0.5"/>
+  <line x1="180" y1="57" x2="178" y2="73" stroke="#6a0000" stroke-width="1" opacity="0.5"/>
+  <line x1="200" y1="56" x2="200" y2="73" stroke="#6a0000" stroke-width="1" opacity="0.5"/>
+  <line x1="220" y1="57" x2="222" y2="73" stroke="#6a0000" stroke-width="1" opacity="0.5"/>
+  <line x1="235" y1="60" x2="237" y2="75" stroke="#6a0000" stroke-width="1" opacity="0.5"/>
+  <!-- Left sleeve -->
+  <path d="M 132,138 L 75,158 L 60,115 L 135,95Z" fill="#c62828" opacity="0.8"/>
+  <!-- Right sleeve -->
+  <path d="M 268,138 L 325,158 L 340,115 L 265,95Z" fill="#c62828" opacity="0.8"/>
+  <!-- Zipper -->
+  <line x1="200" y1="78" x2="200" y2="315" stroke="#ccc" stroke-width="3"/>
+  <rect x="196" y="100" width="8" height="12" rx="2" fill="#aaa" stroke="#888" stroke-width="1"/>
+  <!-- Zipper teeth -->
+  <g opacity="0.4">
+    <rect x="196" y="115" width="3" height="3" fill="#aaa"/>
+    <rect x="201" y="115" width="3" height="3" fill="#aaa"/>
+    <rect x="196" y="122" width="3" height="3" fill="#aaa"/>
+    <rect x="201" y="122" width="3" height="3" fill="#aaa"/>
+    <rect x="196" y="129" width="3" height="3" fill="#aaa"/>
+    <rect x="201" y="129" width="3" height="3" fill="#aaa"/>
+  </g>
+  <!-- Left chest pocket -->
+  <rect x="145" y="155" width="48" height="38" rx="3" fill="#c62828" stroke="#8b0000" stroke-width="1.5"/>
+  <line x1="145" y1="165" x2="193" y2="165" stroke="#8b0000" stroke-width="1.5"/>
+  <!-- Ribbed hem -->
+  <path d="M 132,311 Q 200,321 268,311 L 268,328 Q 200,338 132,328Z" fill="#8b0000"/>
+  <!-- Ribbed cuffs -->
+  <rect x="59" y="150" width="16" height="22" rx="4" fill="#8b0000"/>
+  <rect x="325" y="150" width="16" height="22" rx="4" fill="#8b0000"/>
+</svg>

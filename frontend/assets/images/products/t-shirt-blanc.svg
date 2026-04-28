@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="white"/>
+  <!-- T-shirt body -->
+  <path d="
+    M 145,75
+    Q 200,100 255,75
+    L 340,110
+    L 325,150
+    L 265,130
+    L 265,330
+    Q 200,340 135,330
+    L 135,130
+    L 75,150
+    L 60,110
+    Z
+  " fill="#f0f0f0" stroke="#ccc" stroke-width="2"/>
+  <!-- Collar shadow -->
+  <path d="M 145,75 Q 200,100 255,75 Q 200,115 145,75Z" fill="#ddd" opacity="0.7"/>
+  <!-- Sleeve shading -->
+  <path d="M 265,130 L 325,150 L 340,110 L 275,93Z" fill="#e0e0e0"/>
+  <path d="M 135,130 L 75,150 L 60,110 L 125,93Z" fill="#e0e0e0"/>
+  <!-- Subtle fold lines -->
+  <line x1="200" y1="145" x2="200" y2="320" stroke="#ccc" stroke-width="1.5" opacity="0.6"/>
+  <path d="M 160,200 Q 200,210 240,200" stroke="#ccc" stroke-width="1" fill="none" opacity="0.5"/>
+  <!-- OS tag label -->
+  <rect x="185" y="82" width="30" height="12" rx="2" fill="#bbb" opacity="0.5"/>
+</svg>

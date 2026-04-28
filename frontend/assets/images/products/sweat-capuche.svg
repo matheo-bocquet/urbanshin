@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="white"/>
+  <!-- Hood -->
+  <path d="
+    M 145,80
+    Q 150,30 200,25
+    Q 250,30 255,80
+    Q 230,95 200,100
+    Q 170,95 145,80
+  " fill="#2c3e50" stroke="#1a252f" stroke-width="2"/>
+  <!-- Hood inner shadow -->
+  <path d="M 165,78 Q 200,95 235,78 Q 215,100 200,102 Q 185,100 165,78Z" fill="#1a252f" opacity="0.5"/>
+  <!-- Main body -->
+  <path d="
+    M 145,80
+    Q 200,105 255,80
+    L 335,115
+    L 320,155
+    L 265,135
+    L 265,335
+    Q 200,345 135,335
+    L 135,135
+    L 80,155
+    L 65,115
+    Z
+  " fill="#2c3e50" stroke="#1a252f" stroke-width="2"/>
+  <!-- Sleeves shading -->
+  <path d="M 265,135 L 320,155 L 335,115 L 270,98Z" fill="#253545" opacity="0.7"/>
+  <path d="M 135,135 L 80,155 L 65,115 L 130,98Z" fill="#253545" opacity="0.7"/>
+  <!-- Kangaroo pocket -->
+  <path d="M 160,250 Q 200,245 240,250 L 240,295 Q 200,300 160,295 Z" fill="#253545" stroke="#1a252f" stroke-width="1.5"/>
+  <!-- Pocket center divide -->
+  <line x1="200" y1="248" x2="200" y2="296" stroke="#1a252f" stroke-width="1.5" opacity="0.6"/>
+  <!-- Drawstrings -->
+  <line x1="188" y1="100" x2="182" y2="160" stroke="#4a6080" stroke-width="2.5"/>
+  <line x1="212" y1="100" x2="218" y2="160" stroke="#4a6080" stroke-width="2.5"/>
+  <!-- Drawstring tips -->
+  <circle cx="182" cy="162" r="4" fill="#5a7090"/>
+  <circle cx="218" cy="162" r="4" fill="#5a7090"/>
+  <!-- Ribbed hem -->
+  <path d="M 135,330 Q 200,340 265,330 L 265,345 Q 200,355 135,345Z" fill="#253545"/>
+  <!-- Cuffs -->
+  <rect x="65" y="148" width="15" height="20" rx="3" fill="#253545"/>
+  <rect x="320" y="148" width="15" height="20" rx="3" fill="#253545"/>
+</svg>

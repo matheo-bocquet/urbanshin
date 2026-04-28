@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="white"/>
+  <!-- T-shirt body -->
+  <path d="
+    M 145,75
+    Q 200,100 255,75
+    L 340,110
+    L 325,150
+    L 265,130
+    L 265,330
+    Q 200,340 135,330
+    L 135,130
+    L 75,150
+    L 60,110
+    Z
+  " fill="#4a3728" stroke="#3a2718" stroke-width="2"/>
+  <!-- Collar -->
+  <path d="M 145,75 Q 200,100 255,75 Q 200,115 145,75Z" fill="#3a2718" opacity="0.5"/>
+  <!-- Sleeves -->
+  <path d="M 265,130 L 325,150 L 340,110 L 275,93Z" fill="#3a2718" opacity="0.4"/>
+  <path d="M 135,130 L 75,150 L 60,110 L 125,93Z" fill="#3a2718" opacity="0.4"/>
+  <!-- Vintage graphic: sun/star shape -->
+  <circle cx="200" cy="210" r="45" fill="none" stroke="#c8a96e" stroke-width="2" opacity="0.9"/>
+  <circle cx="200" cy="210" r="30" fill="#c8a96e" opacity="0.8"/>
+  <!-- Star rays -->
+  <g stroke="#c8a96e" stroke-width="2" opacity="0.9">
+    <line x1="200" y1="155" x2="200" y2="145"/>
+    <line x1="200" y1="265" x2="200" y2="275"/>
+    <line x1="145" y1="210" x2="135" y2="210"/>
+    <line x1="255" y1="210" x2="265" y2="210"/>
+    <line x1="161" y1="171" x2="154" y2="164"/>
+    <line x1="239" y1="249" x2="246" y2="256"/>
+    <line x1="239" y1="171" x2="246" y2="164"/>
+    <line x1="161" y1="249" x2="154" y2="256"/>
+  </g>
+  <!-- Vintage text -->
+  <text x="200" y="215" text-anchor="middle" font-family="serif" font-size="11" fill="#4a3728" font-weight="bold">URBAN</text>
+  <!-- Worn/distressed effect -->
+  <rect x="155" y="165" width="90" height="4" rx="2" fill="#4a3728" opacity="0.3"/>
+  <rect x="170" y="248" width="60" height="3" rx="1" fill="#4a3728" opacity="0.2"/>
+</svg>
